@@ -1,257 +1,74 @@
-<!doctype html>
-<html lang="pt-br">
-<head>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Catálogo — KMNO Sports × Nova União</title>
-  <style>
-    :root {
-      --navy: #0C162A; --red: #CE2C2C; --ink: #EAEAEA; --bg: #0f0f10;
-      --card: #111315; --stroke: #1e1f22; --muted: #d6d6d6;
-    }
-    * { box-sizing: border-box; }
-    body { margin:0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial;
-            background:var(--bg); color:var(--ink); }
-    header { position: sticky; top:0; z-index:50; background: rgba(13,14,16,.7); backdrop-filter: blur(6px);
-              border-bottom: 6px solid var(--red); }
-    header .wrap { max-width: 1120px; margin:0 auto; padding:12px 16px; display:flex; align-items:center; justify-content:space-between; }
-    header h1 { margin:0; font-size:16px; letter-spacing:.3px; font-weight:800; }
-    header nav a { color:#fff; text-decoration:none; margin-left:14px; font-weight:700; font-size:13px; }
-    header nav a:hover { text-decoration:underline; }
-    .hero { height: 78vh; min-height: 520px; max-height: 860px;
-      background-image: url('sandbox:/mnt/data/D0F2CDF4-D813-452F-A75F-0D16249CBA21.png'); background-size: cover; background-position: center;
-      display: grid; place-items: end start; padding: 40px 28px; position: relative; }
-    .hero::after { content:""; position:absolute; inset:0;
-      background: linear-gradient(180deg, rgba(0,0,0,.20) 0%, rgba(0,0,0,.55) 60%, rgba(0,0,0,.90) 100%); }
-    .hero .content { position: relative; z-index: 2; max-width: 1120px; width:100%; margin: 0 auto; }
-    .hero h2 { margin: 0 0 10px; font-size: clamp(28px, 5vw, 54px); line-height:1.05; font-weight: 900; }
-    .hero p  { margin: 0; font-size: clamp(14px, 2.2vw, 18px); opacity:.96; }
-    .container { max-width: 1120px; margin: 24px auto; padding: 0 16px; }
-    .card { background: var(--card); border: 1px solid var(--stroke); border-radius: 14px; padding: 20px; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
-    h2 { margin: 0 0 8px; font-size: 26px; color: #f4f4f4; }
-    h3 { margin: 0 0 8px; font-size: 20px; color: #f4f4f4; }
-    p  { line-height: 1.6; color:var(--muted); }
-    .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
-    .span-4 { grid-column: span 4; } .span-6 { grid-column: span 6; } .span-8 { grid-column: span 8; } .span-12 { grid-column: span 12; }
-    .pill { display:inline-block; background: #2b2f36; color: #fff; padding: 6px 10px; font-size: 12px; border-radius: 999px; font-weight: 700; letter-spacing: .3px; }
-    .accent { height: 6px; background: var(--red); border-radius: 8px; margin: 8px 0 16px; opacity:.9; }
-    .btn { display:inline-flex; align-items:center; gap:8px; padding: 10px 14px; border-radius: 10px; border: 1px solid #2a2c30; background: #1a1d21; text-decoration: none; color: #fff; font-weight: 700; }
-    .btn.primary { background: var(--red); border-color: var(--red); }
-    .btn:hover { filter: brightness(1.05); }
-    .photo { width: 100%; aspect-ratio: 4/3; background: #0e1013; border: 1px dashed #3a3d44; color: #9b9da3; display: grid; place-items: center; border-radius: 12px; overflow:hidden; }
-    .photo img { width:100%; height:100%; object-fit:cover; }
-    .index a { display:block; padding: 10px 12px; background:#121417; border:1px solid #202329; border-radius: 8px; text-decoration:none; color: #e8e8e8; }
-    .index a:hover { background:#171a1f; }
-    .size-grid { display:grid; grid-template-columns: repeat(12,1fr); gap:16px; }
-    .size-grid figure { grid-column: span 12; background:#0f1113; border:1px solid #23262c; border-radius:12px; padding:8px; margin:0; }
-    .size-grid img { width:100%; height:auto; border-radius:8px; display:block; }
-    .size-grid figcaption { color:#bfc3c9; font-size:12px; padding:6px 4px 2px; }
-    @media (min-width: 920px) {
-      .size-grid figure.w6 { grid-column: span 6; }
-    }
-    footer { text-align:center; color:#9a9a9a; margin: 42px 0; }
-    @media (max-width: 860px) { .span-4,.span-6,.span-8 { grid-column: span 12; } header nav { display:none; } }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="wrap">
-      <h1>KMNO Sports × Nova União — Catálogo</h1>
-      <nav>
-        <a href="#apresentacao">Apresentação</a>
-        <a href="#neo-infantil">NEO Infantil</a>
-        <a href="#neo-pro">NEO PRO</a>
-        <a href="#faixas">Faixas</a>
-        <a href="#rash">Rash</a>
-        <a href="#bermudas">Bermudas</a>
-        <a href="#pedidos">Pedidos</a>
-        <a href="#tamanhos">Tamanhos</a>
-        <a href="#contato">Contato</a>
-      </nav>
-    </div>
-  </header>
+<!doctype html><html lang="pt-br"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Catálogo — KMNO Sports × Nova União</title>
+<style>
+:root{--red:#CE2C2C;--ink:#EAEAEA;--bg:#0f0f10;--card:#111315;--stroke:#1e1f22;--muted:#d6d6d6}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial;background:var(--bg);color:var(--ink)}
+header{position:sticky;top:0;z-index:50;background:rgba(13,14,16,.7);backdrop-filter:blur(6px);border-bottom:6px solid var(--red)}
+header .wrap{max-width:1120px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;justify-content:space-between}
+header h1{margin:0;font-size:16px;letter-spacing:.3px;font-weight:800}
+header nav a{color:#fff;text-decoration:none;margin-left:14px;font-weight:700;font-size:13px}header nav a:hover{text-decoration:underline}
+.hero{height:78vh;min-height:520px;max-height:860px;background-image:url('/assets/hero.png');background-size:cover;background-position:center;display:grid;place-items:end start;padding:40px 28px;position:relative}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.20) 0%,rgba(0,0,0,.55) 60%,rgba(0,0,0,.90) 100%)}
+.hero .content{position:relative;z-index:2;max-width:1120px;width:100%;margin:0 auto}.hero h2{margin:0 0 10px;font-size:clamp(28px,5vw,54px);line-height:1.05;font-weight:900}.hero p{
+margin:0;font-size:clamp(14px,2.2vw,18px);opacity:.96}.container{max-width:1120px;margin:24px auto;padding:0 16px}.card{background:var(--card);border:1px solid var(--stroke);border-radius:14px;padding:20px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+h2{margin:0 0 8px;font-size:26px;color:#f4f4f4}p{line-height:1.6;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.span-4{grid-column:span 4}.span-6{grid-column:span 6}.span-12{grid-column:span 12}
+.pill{display:inline-block;background:#2b2f36;color:#fff;padding:6px 10px;font-size:12px;border-radius:999px;font-weight:700;letter-spacing:.3px}.accent{height:6px;background:var(--red);border-radius:8px;margin:8px 0 16px;opacity:.9}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;border:1px solid #2a2c30;background:#1a1d21;text-decoration:none;color:#fff;font-weight:700}.btn.primary{background:var(--red);border-color:var(--red)}
+.btn:hover{filter:brightness(1.05)}.photo{width:100%;aspect-ratio:4/3;background:#0e1013;border:1px dashed #3a3d44;color:#9b9da3;display:grid;place-items:center;border-radius:12px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}.index a{display:block;padding:10px 12px;background:#121417;border:1px solid #202329;border-radius:8px;text-decoration:none;color:#e8e8e8}
+.index a:hover{background:#171a1f}.size-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.size-grid figure{grid-column:span 12;background:#0f1113;border:1px solid #23262c;border-radius:12px;padding:8px;margin:0}
+.size-grid img{width:100%;height:auto;border-radius:8px;display:block}.size-grid figcaption{color:#bfc3c9;font-size:12px;padding:6px 4px 2px}
+@media (min-width:920px){.size-grid figure.w6{grid-column:span 6}}footer{text-align:center;color:#9a9a9a;margin:42px 0}
+@media (max-width:860px){.span-4,.span-6,.span-8{grid-column:span 12}header nav{display:none}}
+</style></head><body>
+<header><div class="wrap"><h1>KMNO Sports × Nova União — Catálogo</h1><nav>
+<a href="#apresentacao">Apresentação</a><a href="#neo-infantil">NEO Infantil</a><a href="#neo-pro">NEO PRO</a><a href="#faixas">Faixas</a><a href="#rash">Rash</a><a href="#bermudas">Bermudas</a><a href="#pedidos">Pedidos</a><a href="#tamanhos">Tamanhos</a><a href="#contato">Contato</a>
+</nav></div></header>
+<section class="hero" id="topo"><div class="content"><h2>EQUIPAMENTO QUE ACOMPANHA SUA EVOLUÇÃO</h2><p>Linha NEO — Performance, durabilidade e identidade para atletas de todos os níveis.</p></div></section>
+<main class="container">
+<section id="indice" class="card"><h2>Índice</h2><div class="accent"></div><div class="grid index">
+<a class="span-4" href="#apresentacao">Apresentação</a><a class="span-4" href="#neo-infantil">Kimonos — NEO Infantil</a><a class="span-4" href="#neo-pro">Kimonos — NEO PRO Adulto</a><a class="span-4" href="#faixas">Faixas de Jiu-Jitsu</a><a class="span-4" href="#rash">Linha No-Gi — Rash Guards</a><a class="span-4" href="#bermudas">Linha No-Gi — Bermudas</a><a class="span-4" href="#pedidos">Pedidos, Prazos & Personalização</a><a class="span-4" href="#tamanhos">Guia de Tamanhos</a><a class="span-4" href="#contato">Contato</a>
+</div></section>
+<section id="apresentacao" class="card"><span class="pill">CATÁLOGO</span><h2>Apresentação</h2><div class="accent"></div>
+<p>A KMNO Sports apresenta a linha oficial <strong>Nova União</strong>: kimonos com patch ou bordado (modelos <strong>NEO Infantil</strong> e <strong>NEO PRO Adulto</strong>), além de <strong>faixas</strong>, <strong>rash guards</strong> e <strong>bermudas No-Gi</strong>. Produção com <strong>costuras reforçadas</strong>, materiais de alto desempenho e personalização <strong>conforme sua preferência</strong>, mantendo o padrão visual clean da Nova União.</p>
+<div class="block"><a class="btn primary" href="https://wa.me/5547997780240?text=Ol%C3%A1%20KMNO%20Sports%2C%20quero%20or%C3%A7amento%20da%20linha%20Nova%20Uni%C3%A3o" target="_blank" rel="noopener">WhatsApp: (47) 99778-0240</a>
+<a class="btn" href="mailto:gabriel@kmno.com.br">E-mail: gabriel@kmno.com.br</a></div></section>
 
-  <section class="hero" id="topo">
-    <div class="content">
-      <h2>EQUIPAMENTO QUE ACOMPANHA SUA EVOLUÇÃO</h2>
-      <p>Linha NEO — Performance, durabilidade e identidade para atletas de todos os níveis.</p>
-    </div>
-  </section>
+<section id="neo-infantil" class="card"><span class="pill">KIMONOS</span><h2>NEO Infantil</h2><div class="accent"></div><div class="grid">
+<div class="span-6"><ul><li>Modelagem: tradicional</li><li>Jaqueta: tecido trançado <strong>420 g/m²</strong> (mesma gramatura do adulto)</li><li>Mangas: <strong>costura tripla</strong></li><li>Gola: <strong>sarja 100% algodão</strong></li><li>Calça: <strong>algodão</strong> com passadores e cordão</li><li>Personalização: patch ou bordado <strong>conforme sua preferência</strong></li></ul></div>
+<div class="span-6"><div class="photo"><img src="/assets/neo_infantil.png" alt="Kimono NEO Infantil — Nova União"/></div></div></div></section>
 
-  <main class="container">
-    <!-- Índice -->
-    <section id="indice" class="card">
-      <h2>Índice</h2>
-      <div class="accent"></div>
-      <div class="grid index">
-        <a class="span-4" href="#apresentacao">Apresentação</a>
-        <a class="span-4" href="#neo-infantil">Kimonos — NEO Infantil</a>
-        <a class="span-4" href="#neo-pro">Kimonos — NEO PRO Adulto</a>
-        <a class="span-4" href="#faixas">Faixas de Jiu-Jitsu</a>
-        <a class="span-4" href="#rash">Linha No-Gi — Rash Guards</a>
-        <a class="span-4" href="#bermudas">Linha No-Gi — Bermudas</a>
-        <a class="span-4" href="#pedidos">Pedidos, Prazos & Personalização</a>
-        <a class="span-4" href="#tamanhos">Guia de Tamanhos</a>
-        <a class="span-4" href="#contato">Contato</a>
-      </div>
-    </section>
+<section id="neo-pro" class="card"><span class="pill">KIMONOS</span><h2>NEO PRO Adulto</h2><div class="accent"></div><div class="grid">
+<div class="span-6"><ul><li>Modelagem: tradicional</li><li>Jaqueta: tecido trançado <strong>420 g/m²</strong></li><li>Reforços: nos principais pontos de tensão</li><li>Calça: <strong>ripstop 70% algodão</strong> (leve; ideal para bater peso)</li><li>Homologação: <strong>IBJJF</strong></li><li>Personalização: patch ou bordado <strong>conforme sua preferência</strong></li></ul></div>
+<div class="span-6"><div class="photo"><img src="/assets/neo_pro.png" alt="Kimono NEO PRO — Nova União"/></div></div></div></section>
 
-    <!-- Apresentação -->
-    <section id="apresentacao" class="card">
-      <span class="pill">CATÁLOGO</span>
-      <h2>Apresentação</h2>
-      <div class="accent"></div>
-      <p>A KMNO Sports apresenta a linha oficial <strong>Nova União</strong>: kimonos com patch ou bordado (modelos <strong>NEO Infantil</strong> e <strong>NEO PRO Adulto</strong>), além de <strong>faixas</strong>, <strong>rash guards</strong> e <strong>bermudas No-Gi</strong>. Produção com <strong>costuras reforçadas</strong>, materiais de alto desempenho e personalização <strong>conforme sua preferência</strong>, mantendo o padrão visual clean da Nova União.</p>
-      <div class="block">
-        <a class="btn primary" href="https://wa.me/5547997780240?text=Ol%C3%A1%20KMNO%20Sports%2C%20quero%20or%C3%A7amento%20da%20linha%20Nova%20Uni%C3%A3o" target="_blank" rel="noopener">WhatsApp: (47) 99778‑0240</a>
-        <a class="btn" href="mailto:gabriel@kmno.com.br">E-mail: gabriel@kmno.com.br</a>
-      </div>
-    </section>
+<section id="faixas" class="card"><span class="pill">FAIXAS</span><h2>Faixas de Jiu-Jitsu</h2><div class="accent"></div><div class="grid">
+<div class="span-6"><ul><li>Composição: <strong>100% algodão</strong></li><li>Construção: <strong>7 linhas de costura</strong></li><li>Graduações: infantil e adulto</li><li>Cores: conforme oficiais da modalidade</li></ul></div>
+<div class="span-6"><div class="photo"><img src="/assets/faixas.png" alt="Faixas BJJ — Nova União"/></div></div></div></section>
 
-    <!-- NEO Infantil -->
-    <section id="neo-infantil" class="card">
-      <span class="pill">KIMONOS</span>
-      <h2>NEO Infantil</h2>
-      <div class="accent"></div>
-      <div class="grid">
-        <div class="span-6">
-          <ul>
-            <li>Modelagem: tradicional</li>
-            <li>Jaqueta: tecido trançado <strong>420 g/m²</strong> (mesma gramatura do adulto)</li>
-            <li>Mangas: <strong>costura tripla</strong></li>
-            <li>Gola: <strong>sarja 100% algodão</strong></li>
-            <li>Calça: <strong>algodão</strong> com passadores e cordão</li>
-            <li>Personalização: patch ou bordado <strong>conforme sua preferência</strong></li>
-          </ul>
-        </div>
-        <div class="span-6">
-          <div class="photo"><img src="sandbox:/mnt/data/A_digital_photograph_features_a_young_boy_of_Hispa.png" alt="Kimono NEO Infantil — Nova União"/></div>
-        </div>
-      </div>
-    </section>
+<section id="rash" class="card"><span class="pill">NO-GI</span><h2>Rash Guards</h2><div class="accent"></div><div class="grid">
+<div class="span-6"><ul><li><strong>Pedido mínimo: 10 unidades</strong></li><li>Tecido: malha <strong>Extreme Combat 175 g/m²</strong></li><li>Composição: <strong>88% poliéster / 12% elastano</strong></li><li>Proteção UV: <strong>UV-Shield FPU50+</strong> (&gt;98% UV-A/UV-B)</li><li>Costuras reforçadas</li><li>Modelagem: manga curta e manga longa</li></ul></div>
+<div class="span-6"><div class="photo"><img src="/assets/rash.png" alt="Rash Guard — Nova União"/></div></div></div></section>
 
-    <!-- NEO PRO Adulto -->
-    <section id="neo-pro" class="card">
-      <span class="pill">KIMONOS</span>
-      <h2>NEO PRO Adulto</h2>
-      <div class="accent"></div>
-      <div class="grid">
-        <div class="span-6">
-          <ul>
-            <li>Modelagem: tradicional</li>
-            <li>Jaqueta: tecido trançado <strong>420 g/m²</strong></li>
-            <li>Reforços: nos principais pontos de tensão</li>
-            <li>Calça: <strong>ripstop 70% algodão</strong> (leve; ideal para bater peso)</li>
-            <li>Homologação: <strong>IBJJF</strong></li>
-            <li>Personalização: patch ou bordado <strong>conforme sua preferência</strong></li>
-          </ul>
-        </div>
-        <div class="span-6"><div class="photo"><img src="sandbox:/mnt/data/A_high-resolution_portrait_photograph_features_a_m.png" alt="Kimono NEO PRO — Nova União"/></div></div>
-      </div>
-    </section>
+<section id="bermudas" class="card"><span class="pill">NO-GI</span><h2>Bermudas No-Gi</h2><div class="accent"></div><div class="grid">
+<div class="span-6"><ul><li><strong>Pedido mínimo: 10 unidades</strong></li><li>Tecido principal: <strong>poliéster</strong> (alto desempenho)</li><li>Entrepernas (gancho): <strong>elastano</strong> (mobilidade)</li><li>Modelagem anatômica, leve e versátil</li><li>Costuras reforçadas</li></ul></div>
+<div class="span-6"><div class="photo"><img src="/assets/bermudas.png" alt="Bermudas No-Gi — Nova União"/></div></div></section>
 
-    <!-- Faixas -->
-    <section id="faixas" class="card">
-      <span class="pill">FAIXAS</span>
-      <h2>Faixas de Jiu-Jitsu</h2>
-      <div class="accent"></div>
-      <div class="grid">
-        <div class="span-6">
-          <ul>
-            <li>Composição: <strong>100% algodão</strong></li>
-            <li>Construção: <strong>7 linhas de costura</strong></li>
-            <li>Graduações: infantil e adulto</li>
-            <li>Cores: conforme oficiais da modalidade</li>
-          </ul>
-        </div>
-        <div class="span-6"><div class="photo"><img src="sandbox:/mnt/data/A_digital_photograph_displays_five_Brazilian_Jiu-J.png" alt="Faixas BJJ — Nova União"/></div></div>
-      </div>
-    </section>
+<section id="tamanhos" class="card"><span class="pill">TAMANHOS</span><h2>Guia de Tamanhos</h2><div class="accent"></div>
+<div class="size-grid">
+<figure class="w6"><img src="/assets/tabela_kimono_infantil.jpg" alt="Tabela — Kimono NEO Infantil"/><figcaption>Kimono NEO Infantil</figcaption></figure>
+<figure class="w6"><img src="/assets/tabela_kimono_adulto.jpg" alt="Tabela — Kimono NEO / NEO PRO Adulto"/><figcaption>Kimono NEO / NEO PRO Adulto</figcaption></figure>
+<figure class="w6"><img src="/assets/tabela_rash_infantil.jpg" alt="Tabela — Rash Guard Infantil (MC/ML)"/><figcaption>Rash Guard Infantil — manga curta e longa</figcaption></figure>
+<figure class="w6"><img src="/assets/tabela_rash_adulto.jpg" alt="Tabela — Rash Guard Adulto (MC/ML)"/><figcaption>Rash Guard Adulto — manga curta e longa</figcaption></figure>
+<figure class="span-12"><img src="/assets/tabela_bermudas.jpg" alt="Tabela — Bermudas No-Gi (Infantil e Adulto)"/><figcaption>Bermuda No-Gi — Infantil e Adulto</figcaption></figure>
+</div></section>
 
-    <!-- Rash Guards -->
-    <section id="rash" class="card">
-      <span class="pill">NO-GI</span>
-      <h2>Rash Guards</h2>
-      <div class="accent"></div>
-      <div class="grid">
-        <div class="span-6">
-          <ul>
-            <li><strong>Pedido mínimo: 10 unidades</strong></li>
-            <li>Tecido: malha <strong>Extreme Combat 175 g/m²</strong></li>
-            <li>Composição: <strong>88% poliéster / 12% elastano</strong></li>
-            <li>Proteção UV: <strong>UV‑Shield FPU50+</strong> (&gt;98% UV‑A/UV‑B)</li>
-            <li>Costuras reforçadas</li>
-            <li>Modelagem: manga curta e manga longa</li>
-          </ul>
-        </div>
-        <div class="span-6"><div class="photo"><img src="sandbox:/mnt/data/A_digital_photograph_features_a_short-sleeved_Nova.png" alt="Rash Guard — Nova União"/></div></div>
-      </div>
-    </section>
-
-    <!-- Bermudas -->
-    <section id="bermudas" class="card">
-      <span class="pill">NO-GI</span>
-      <h2>Bermudas No-Gi</h2>
-      <div class="accent"></div>
-      <div class="grid">
-        <div class="span-6">
-          <ul>
-            <li><strong>Pedido mínimo: 10 unidades</strong></li>
-            <li>Tecido principal: <strong>poliéster</strong> (alto desempenho)</li>
-            <li>Entrepernas (gancho): <strong>elastano</strong> (mobilidade)</li>
-            <li>Modelagem anatômica, leve e versátil</li>
-            <li>Costuras reforçadas</li>
-          </ul>
-        </div>
-        <div class="span-6"><div class="photo"><img src="sandbox:/mnt/data/A_digital_photograph_showcases_the_lower_half_of_a.png" alt="Bermudas No-Gi — Nova União"/></div></div>
-      </div>
-    </section>
-
-    <!-- Tamanhos -->
-    <section id="tamanhos" class="card">
-      <span class="pill">TAMANHOS</span>
-      <h2>Guia de Tamanhos</h2>
-      <div class="accent"></div>
-      <div class="size-grid">
-        <figure class="w6">
-          <img src="sandbox:/mnt/data/NEO_INFANTIL_1753844742094715.jpeg" alt="Tabela — Kimono NEO Infantil"/>
-          <figcaption>Kimono NEO Infantil</figcaption>
-        </figure>
-        <figure class="w6">
-          <img src="sandbox:/mnt/data/NEONEO_PRO_1753844729876893.jpeg" alt="Tabela — Kimono NEO / NEO PRO Adulto"/>
-          <figcaption>Kimono NEO / NEO PRO Adulto</figcaption>
-        </figure>
-        <figure class="w6">
-          <img src="sandbox:/mnt/data/RASH_INFANTIL__MC_e_ML_1753844705698413.jpeg" alt="Tabela — Rash Guard Infantil (MC/ML)"/>
-          <figcaption>Rash Guard Infantil — manga curta e longa</figcaption>
-        </figure>
-        <figure class="w6">
-          <img src="sandbox:/mnt/data/RASH_ADULTO__MC_e_ML_1753844705918182.jpeg" alt="Tabela — Rash Guard Adulto (MC/ML)"/>
-          <figcaption>Rash Guard Adulto — manga curta e longa</figcaption>
-        </figure>
-        <figure class="span-12">
-          <img src="sandbox:/mnt/data/Medidas_Bermudas__Abril_2025_1753844705017942.jpeg" alt="Tabela — Bermudas No-Gi (Infantil e Adulto)"/>
-          <figcaption>Bermuda No‑Gi — Infantil e Adulto</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- Contato -->
-    <section id="contato" class="card">
-      <span class="pill">CONTATO</span>
-      <h2>KMNO Sports</h2>
-      <div class="accent"></div>
-      <p>Atendimento B2B — academias, professores e marcas próprias.</p>
-      <div class="block">
-        <a class="btn primary" href="https://wa.me/5547997780240?text=Ol%C3%A1%20KMNO%20Sports%2C%20quero%20or%C3%A7amento%20da%20linha%20Nova%20Uni%C3%A3o" target="_blank" rel="noopener">WhatsApp: (47) 99778‑0240</a>
-        <a class="btn" href="mailto:gabriel@kmno.com.br">E-mail: gabriel@kmno.com.br</a>
-        <a class="btn" href="https://instagram.com/kmnosports" target="_blank" rel="noopener">@kmnosports</a>
-        <a class="btn" href="https://instagram.com/stancefight" target="_blank" rel="noopener">@stancefight</a>
-      </div>
-      <p style="color:#9a9a9a; font-size:12px; margin-top:6px;">Atualizado em 15/08/2025.</p>
-    </section>
-
-    <footer>© 2025 KMNO Sports. Todos os direitos reservados.</footer>
-  </main>
-</body>
-</html>
+<section id="contato" class="card"><span class="pill">CONTATO</span><h2>KMNO Sports</h2><div class="accent"></div><p>Atendimento B2B — academias, professores e marcas próprias.</p>
+<div class="block"><a class="btn primary" href="https://wa.me/5547997780240?text=Ol%C3%A1%20KMNO%20Sports%2C%20quero%20or%C3%A7amento%20da%20linha%20Nova%20Uni%C3%A3o" target="_blank" rel="noopener">WhatsApp: (47) 99778-0240</a>
+<a class="btn" href="mailto:gabriel@kmno.com.br">E-mail: gabriel@kmno.com.br</a>
+<a class="btn" href="https://instagram.com/kmnosports" target="_blank" rel="noopener">@kmnosports</a>
+<a class="btn" href="https://instagram.com/stancefight" target="_blank" rel="noopener">@stancefight</a></div>
+<p style="color:#9a9a9a;font-size:12px;margin-top:6px;">Atualizado em 2025.</p></section>
+<footer>© 2025 KMNO Sports. Todos os direitos reservados.</footer>
+</main></body></html>
